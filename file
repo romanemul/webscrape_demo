@@ -1,0 +1,26 @@
+<html>
+<li>
+    <div class="img-product">
+        <a href="/produkt/krups-ea-810b//" title="Krups EA 810B">
+            <img src="https://cdn.apollos.cz/IMGCACHE/K20200608194432422/220_K20200608194432422_1.webp" alt="Krups EA 810B">
+        </a>
+    </div>
+    <div class="info-product">
+        <div class="name">
+            <a href="/produkt/krups-ea-810b//" title="Krups EA 810B">Krups EA 810B</a>
+        </div>
+        <div class="queue">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+        </div>
+        <div class="price">
+            <span class="sale">8 850 Kč</span>
+            <span class="regular">10 177 Kč</span>
+        </div>
+    </div>
+    <div class="clearfix"></div>
+</li>
+</html>

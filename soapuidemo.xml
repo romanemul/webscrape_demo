@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:soapui-project name="Scraper Demo" resourceRoot="" soapui-version="5.7.0" xmlns:con="http://eviware.com/soapui/config">
+  <con:restService name="Scraping API">
+    <con:restResource name="Scrape" path="/">
+      <con:restMethod name="POST /scrape">
+        <con:restRequest name="Scrape Alza" method="POST" url="http://localhost:8000/scrape">
+          <con:request>
+            <url>{"url": "https://www.alza.cz"}</url>
+          </con:request>
+        </con:restRequest>
+      </con:restMethod>
+    </con:restResource>
+  </con:restService>
+</con:soapui-project>

@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "Scraping Demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Scrape Alza",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"url\": \"https://www.alza.cz\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/scrape",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["scrape"]
+        }
+      }
+    },
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/health",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["health"]
+        }
+      }
+    }
+  ]
+}
